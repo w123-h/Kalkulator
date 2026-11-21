@@ -7,8 +7,7 @@ import androidx.activity.enableEdgeToEdge
 import com.example.test2.ui.theme.Test2Theme
 
 /**
- * Точка входа: только запуск приложения.
- * Вся логика калькулятора вынесена в отдельные файлы.
+ * Точка входа: только запуск приложения
  */
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

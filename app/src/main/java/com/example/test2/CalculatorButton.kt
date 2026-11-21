@@ -19,12 +19,8 @@ import androidx.compose.ui.unit.sp
  * Универсальная кнопка калькулятора.
  */
 @Composable
-fun CalculatorButton(
-    label: String,
-    height: Dp,
-    modifier: Modifier = Modifier,
-    onClick: () -> Unit
-) {
+fun CalculatorButton(label: String, height: Dp, modifier: Modifier = Modifier, onClick: () -> Unit)
+{
     // Определяется тип кнопки
     val isOperator = label in listOf("+", "-", "*", "/", "=", "√", "^")
     val isClear = label == "C" || label == "⌫"

@@ -3,8 +3,7 @@ package com.example.test2
 import kotlin.math.pow
 
 /**
- * Чистая арифметика калькулятора — без текста и состояния.
- * Форматирование и парсинг вынесены в [TextTools].
+ * Чистая арифметика калькулятора — без текста и состояния
  */
 object CalculatorMath {
 
@@ -15,7 +14,7 @@ object CalculatorMath {
         "*" -> a * b
         "/" -> if (b == 0.0) null else a / b
         "^" -> {
-            if (a == 0.0 && b == 0.0) null          // 0^0
+            if (a == 0.0 && b == 0.0) null
             else a.pow(b)
         }
         else -> null

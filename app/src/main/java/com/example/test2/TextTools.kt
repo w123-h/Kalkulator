@@ -5,7 +5,6 @@ import kotlin.math.round
 
 /**
  * Работа с текстом на стандартных API Android/Kotlin.
- * Чистая арифметика остаётся в [CalculatorMath].
  */
 object TextTools {
 

@@ -7,7 +7,6 @@ import androidx.compose.runtime.setValue
 
 /**
  * Состояние калькулятора: иерархия операций, ввод, история и отображение.
- * Вся арифметика вынесена в [CalculatorMath].
  */
 @Stable
 class CalculatorState {
