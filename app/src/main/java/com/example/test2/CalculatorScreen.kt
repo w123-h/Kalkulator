@@ -1,4 +1,4 @@
-package com.example.test2
+﻿package com.example.test2
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -26,10 +26,10 @@ fun CalculatorScreen(
 
     BoxWithConstraints(modifier = modifier.fillMaxSize()) {
         val isLandscape = maxWidth > maxHeight
-        val horizontalPadding = if (isLandscape) 24.dp else 16.dp
-        val verticalPadding = if (isLandscape) 8.dp else 16.dp
-        val buttonHeight = if (isLandscape) 48.dp else 64.dp
-        val displayFontSize = if (isLandscape) 40.sp else 56.sp
+        val horizontalPadding = if (isLandscape) AppDimens.HorizontalPaddingLandscape else AppDimens.HorizontalPaddingPortrait
+        val verticalPadding = if (isLandscape) AppDimens.VerticalPaddingLandscape else AppDimens.VerticalPaddingPortrait
+        val buttonHeight = if (isLandscape) AppDimens.ButtonHeightLandscape else AppDimens.ButtonHeightPortrait
+        val displayFontSize = if (isLandscape) AppDimens.DisplayFontSizeLandscape else AppDimens.DisplayFontSizePortrait
 
         // отображение приложения если горизонтально
         if (isLandscape) {
@@ -37,7 +37,7 @@ fun CalculatorScreen(
                 modifier = Modifier
                     .fillMaxSize()
                     .padding(horizontalPadding, verticalPadding),
-                horizontalArrangement = Arrangement.spacedBy(16.dp)
+                horizontalArrangement = Arrangement.spacedBy(AppDimens.RowSpacingLandscape)
             ) {
                 DisplayArea(
                     state = state,
@@ -62,7 +62,7 @@ fun CalculatorScreen(
                 modifier = Modifier
                     .fillMaxSize()
                     .padding(horizontalPadding, verticalPadding),
-                verticalArrangement = Arrangement.spacedBy(8.dp)
+                verticalArrangement = Arrangement.spacedBy(AppDimens.Spacing)
             ) {
                 DisplayArea(
                     state = state,

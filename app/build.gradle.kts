@@ -34,6 +34,13 @@ android {
     buildFeatures {
         compose = true
     }
+
+    // В AAR есть только x86_64-версия этой библиотеки; приложению она не нужна.
+    packaging {
+        jniLibs {
+            excludes += "**/libandroidx.graphics.path.so"
+        }
+    }
 }
 
 dependencies {

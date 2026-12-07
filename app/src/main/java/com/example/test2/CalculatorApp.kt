@@ -1,4 +1,4 @@
-package com.example.test2
+﻿package com.example.test2
 
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -37,7 +37,7 @@ fun CalculatorApp() {
                 actions = {
                     // Текстовая кнопка вместо иконки
                     TextButton(onClick = { menuExpanded = true }) {
-                        Text("⋮", fontSize = 24.sp)
+                        Text("⋮", fontSize = AppDimens.MenuDotSize)
                     }
 
                     // Выпадающее меню

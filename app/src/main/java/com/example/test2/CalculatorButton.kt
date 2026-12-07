@@ -1,4 +1,4 @@
-package com.example.test2
+﻿package com.example.test2
 
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.height
@@ -34,7 +34,7 @@ fun CalculatorButton(label: String, height: Dp, modifier: Modifier = Modifier, o
 
     // Цвет текста на кнопке
     val contentColor = when {
-        isOperator -> Color.White
+        isOperator -> AppColors.OnAccent
         else -> MaterialTheme.colorScheme.onSurface
     }
 
@@ -42,13 +42,13 @@ fun CalculatorButton(label: String, height: Dp, modifier: Modifier = Modifier, o
     Button(
         onClick = onClick,
         modifier = modifier.height(height),
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(AppDimens.ButtonCorner),
         colors = ButtonDefaults.buttonColors(
             containerColor = containerColor,
             contentColor = contentColor
         ),
-        contentPadding = PaddingValues(0.dp)
+        contentPadding = PaddingValues(AppDimens.NoPadding)
     ) {
-        Text(text = label, fontSize = 24.sp, fontWeight = FontWeight.Medium)
+        Text(text = label, fontSize = AppDimens.ButtonFontSize, fontWeight = FontWeight.Medium)
     }
 }

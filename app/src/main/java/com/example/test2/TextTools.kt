@@ -18,7 +18,7 @@ object TextTools {
     fun parseNumber(value: String?): Double =
         value?.replace(',', '.')?.toDoubleOrNull() ?: 0.0
 
-    /** Внутренний код операции -> отображаемый символ. */
+    /** Внутренний код операции -> отображаемый символ.*/
     fun symbolOf(op: String): String = when (op) {
         "*" -> "×"
         "/" -> "÷"

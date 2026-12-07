@@ -1,4 +1,4 @@
-package com.example.test2
+﻿package com.example.test2
 
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -57,19 +57,19 @@ fun DisplayArea(
         ) {
             Text(
                 text = state.expression,
-                fontSize = 16.sp,
-                color = Color.Gray,
+                fontSize = AppDimens.HistoryFontSize,
+                color = AppColors.History,
                 maxLines = 1,
                 softWrap = false
             )
         }
 
-        Spacer(modifier = Modifier.height(4.dp))
+        Spacer(modifier = Modifier.height(AppDimens.SpacerSmall))
 
         // Текущая операция — знак операции, если введена.
         Text(
             text = state.currentOperationSymbol,
-            fontSize = 24.sp,
+            fontSize = AppDimens.OperationFontSize,
             color = MaterialTheme.colorScheme.primary,
             fontWeight = FontWeight.Medium,
             maxLines = 1,
@@ -77,7 +77,7 @@ fun DisplayArea(
             modifier = Modifier.fillMaxWidth()
         )
 
-        Spacer(modifier = Modifier.height(4.dp))
+        Spacer(modifier = Modifier.height(AppDimens.SpacerSmall))
 
         // Текущее число — крупный шрифт (со скроллом и автоскроллом вправо).
         Row(
