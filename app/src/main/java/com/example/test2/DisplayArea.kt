@@ -1,8 +1,6 @@
 ﻿package com.example.test2
 
-import com.example.test2.ui.theme.AppColors
 import com.example.test2.ui.theme.AppDimens
-
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -17,12 +15,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.TextUnit
-import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
+import com.example.test2.ui.theme.History
 
 /**
  * История последнего вычисления, текущая операция и текущее число.
@@ -61,7 +57,7 @@ fun DisplayArea(
             Text(
                 text = state.expression,
                 fontSize = AppDimens.HistoryFontSize,
-                color = AppColors.History,
+                color = History,
                 maxLines = 1,
                 softWrap = false
             )

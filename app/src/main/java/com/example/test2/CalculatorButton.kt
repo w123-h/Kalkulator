@@ -1,6 +1,5 @@
 ﻿package com.example.test2
 
-import com.example.test2.ui.theme.AppColors
 import com.example.test2.ui.theme.AppDimens
 
 import androidx.compose.foundation.layout.PaddingValues
@@ -12,11 +11,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
-import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
+import com.example.test2.ui.theme.OnAccent
 
 /**
  * Универсальная кнопка калькулятора.
@@ -37,7 +34,7 @@ fun CalculatorButton(label: String, height: Dp, modifier: Modifier = Modifier, o
 
     // Цвет текста на кнопке
     val contentColor = when {
-        isOperator -> AppColors.OnAccent
+        isOperator -> OnAccent
         else -> MaterialTheme.colorScheme.onSurface
     }
 

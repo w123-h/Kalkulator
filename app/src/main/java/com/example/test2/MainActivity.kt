@@ -15,9 +15,7 @@ class MainActivity : ComponentActivity() {
         // Разрешаем контенту рисоваться под статус-баром и навигационной панелью.
         enableEdgeToEdge()
         setContent {
-            Test2Theme {
-                CalculatorApp()
-            }
+            CalculatorApp()
         }
     }
 }
