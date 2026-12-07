@@ -4,6 +4,8 @@ import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.TextUnit
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 // Set of Material typography styles to start with
@@ -32,3 +34,29 @@ val Typography = Typography(
     )
     */
 )
+
+/** Все размеры калькулятора. */
+object AppDimens {
+    // Экран
+    val HorizontalPaddingPortrait = 16.dp
+    val HorizontalPaddingLandscape = 24.dp
+    val VerticalPaddingPortrait = 16.dp
+    val VerticalPaddingLandscape = 8.dp
+    val RowSpacingLandscape = 16.dp
+    val Spacing = 8.dp
+    val SpacerSmall = 4.dp
+
+    // Кнопки
+    val ButtonHeightPortrait = 64.dp
+    val ButtonHeightLandscape = 48.dp
+    val ButtonCorner = 16.dp
+    val NoPadding = 0.dp
+
+    // Текст
+    val ButtonFontSize: TextUnit = 24.sp
+    val OperationFontSize: TextUnit = 24.sp
+    val MenuDotSize: TextUnit = 24.sp
+    val HistoryFontSize: TextUnit = 16.sp
+    val DisplayFontSizePortrait: TextUnit = 56.sp
+    val DisplayFontSizeLandscape: TextUnit = 40.sp
+}

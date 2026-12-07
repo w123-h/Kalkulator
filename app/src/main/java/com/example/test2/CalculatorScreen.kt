@@ -1,5 +1,8 @@
 ﻿package com.example.test2
 
+import com.example.test2.ui.theme.AppColors
+import com.example.test2.ui.theme.AppDimens
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
