@@ -1,5 +1,8 @@
 ﻿package com.example.test2
 
+import com.example.test2.ui.theme.AppColors
+import com.example.test2.ui.theme.AppDimens
+
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.shape.RoundedCornerShape

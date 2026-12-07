@@ -1,5 +1,6 @@
 ﻿package com.example.test2
 
+import com.example.test2.ui.theme.AppDimens
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.DropdownMenu
